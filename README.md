@@ -1,4 +1,4 @@
-<img src="assets/banner.png" alt="ivambit — AI × Quant. Models, markets and risk." width="100%">
+<img src="assets/banner.png" alt="@hawtrey — AI × Quant. Models, markets and risk." width="100%">
 
 AI agents for financial research and algorithmic trading · Based in Spain.
 
